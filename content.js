@@ -21,7 +21,7 @@ if (allowedPaths.includes(currentPath)) {
         ) {
           setTimeout(() => {
             button.click();
-          }, 100);
+          }, 150);
           clickedCount++;
         }
       });
