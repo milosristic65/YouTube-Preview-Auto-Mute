@@ -1,0 +1,14 @@
+{
+  "manifest_version": 1,
+  "name": "YouTube Preview Auto Mute",
+  "version": "1.0",
+  "description": "Automatically mutes YouTube hover preview videos.",
+  "permissions": [],
+  "content_scripts": [
+    {
+      "matches": ["*://*.youtube.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ]
+}
